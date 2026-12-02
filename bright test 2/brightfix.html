@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bright Space — Digital Studio | Front-End Web Developer</title>
+  <meta name="description" content="Portfolio of Bright — building fast, modern, mobile-responsive websites with clean HTML5, CSS3, and sharp dark-mode interfaces." />
+
+  <!-- Custom Dark-Mode SVG Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%230a0a0c'/><text x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='system-ui,sans-serif' font-weight='800' font-size='34' fill='%23ffffff'>B<tspan fill='%2338bdf8'>.</tspan></text></svg>" />
+
+  <!-- Open Graph / LinkedIn & Social Share Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://chetaspace.netlify.app/" />
+  <meta property="og:title" content="Bright Space — Digital Studio" />
+  <meta property="og:description" content="Fast, mobile-responsive websites built from scratch with clean HTML5, CSS3, and sharp dark-mode UI." />
+  <meta property="og:image" content="https://chetaspace.netlify.app/photo2.jpg.jpg" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Top Navigation -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">← BRIGHT SPACE<span class="dot">.</span></a>
+      <nav class="nav-links">
+        <a href="#services">Services</a>
+        <a href="mailto:madubikebright@gmail.com" class="nav-cta">Book Setup</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="badge">
+            <span class="status-dot"></span> FEATURED PROJECT 01
+          </div>
+          <h1>BrightFix Basic Tech</h1>
+          <p class="hero-sub">
+            Simple phone and laptop setup help for everyday users. We help people set up new devices, move photos and contacts, and install basic apps—without the stress.
+          </p>
+          <div class="hero-actions">
+            <a href="#services" class="btn-primary">Explore Services</a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="bf-hero-card">
+            <img src="welcome.jpg" alt="BrightFix Basic Tech device setup" class="bf-cover-img" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section">
+      <div class="container">
+        <p class="section-eyebrow">WHAT WE DO</p>
+        <h2>Everyday Tech Services</h2>
+
+        <div class="bf-services-grid">
+          <!-- Service 1 -->
+          <article class="bf-service-card">
+            <span class="project-num">01</span>
+            <h3>New Phone Setup</h3>
+            <p>We sign in to your accounts, configure essential settings, and safely transfer your photos and contacts.</p>
+            <div class="bf-img-pair">
+              <img src="phone.jgp.jpg" alt="New phone setup preview 1" />
+              <img src="phone.jgp1.jpg" alt="New phone setup preview 2" />
+            </div>
+          </article>
+
+          <!-- Service 2 -->
+          <article class="bf-service-card">
+            <span class="project-num">02</span>
+            <h3>Laptop Setup</h3>
+            <p>We set up your new laptop from scratch, install essential everyday apps, and configure your email accounts.</p>
+            <div class="bf-img-pair">
+              <img src="systemsetup.jgp.jpg" alt="Laptop setup preview 1" />
+              <img src="systemsetup.jgp1.jpg" alt="Laptop setup preview 2" />
+            </div>
+          </article>
+
+          <!-- Service 3 -->
+          <article class="bf-service-card">
+            <span class="project-num">03</span>
+            <h3>Storage Cleanup</h3>
+            <p>We safely free up space and organize files when your phone or laptop runs out of storage.</p>
+            <div class="bf-img-pair">
+              <img src="systemsetup.jgp2.jpg" alt="Storage cleanup preview 1" />
+              <img src="systemsetup.jgp3.jpg" alt="Storage cleanup preview 2" />
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact CTA -->
+    <section class="section">
+      <div class="container contact-box">
+        <p class="section-eyebrow">NEED DEVICE HELP?</p>
+        <h2>We keep things simple and easy to follow.</h2>
+        <p class="contact-sub">Reach out directly for phone setup, laptop configuration, or storage cleanup.</p>
+        <a href="mailto:madubikebright@gmail.com" class="btn-primary">madubikebright@gmail.com</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 BrightFix Basic Tech • Built by <a href="index.html" style="color: #fff;">Bright Space</a></p>
+    </div>
+  </footer>
+  <script>
+ 
+    const copyBtn = document.getElementById('copy-email-btn');
+    if (copyBtn) {
+      copyBtn.addEventListener('click', () => {
+        navigator.clipboard.writeText('madubikebright@gmail.com');
+        copyBtn.textContent = 'Copied! ✓';
+        setTimeout(() => {
+          copyBtn.textContent = 'Copy Email';
+        }, 2000);
+      });
+    }
+  </script>
+
+</body>
+</html>

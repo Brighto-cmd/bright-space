@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bright Space — Digital Studio | Front-End Web Developer</title>
+  <meta name="description" content="Portfolio of Bright — building high-performance, responsive web interfaces with clean HTML5, CSS3, and refined dark-mode architecture." />
+
+  <!-- Custom Dark-Mode SVG Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%230a0a0c'/><text x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='system-ui,sans-serif' font-weight='800' font-size='34' fill='%23ffffff'>B<tspan fill='%2338bdf8'>.</tspan></text></svg>" />
+
+  <!-- Open Graph / LinkedIn & Social Share Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://chetaspace.netlify.app/" />
+  <meta property="og:title" content="Bright Space — Digital Studio" />
+  <meta property="og:description" content="High-performance, responsive websites engineered with semantic HTML5, modern CSS3, and refined dark-mode UI." />
+  <meta property="og:image" content="https://chetaspace.netlify.app/photo2.jpg.jpg" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<body>
+  <canvas id="bg-particles" aria-hidden="true"></canvas>
+  <!-- Top Navigation -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="logo">BRIGHT SPACE<span class="dot">.</span></a>
+      <nav class="nav-links">
+        <a href="#skills">Skills</a>
+        <a href="#work">Work</a>
+        <a href="#contact" class="nav-cta">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <main>
+    <section id="about" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="badge">
+            <span class="status-dot"></span> AVAILABLE FOR SELECT COMMISSIONS
+          </div>
+          <h1>Bright Space: Precision Front-End Engineering &amp; Responsive Design.</h1>
+          <p class="hero-sub">
+            Delivering disciplined HTML5 and CSS3 interfaces with clean dark-mode structure and dependable cross-device responsiveness.
+          </p>
+          <div class="hero-actions">
+            <a href="#work" class="btn-primary">View Work</a>
+            <a href="#contact" class="btn-secondary">Start an Inquiry</a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="avatar-frame">
+            <img src="photo2.jpg.jpg" alt="Bright portrait" class="avatar" />
+          </div>
+        </div>
+      </div>
+
+      <!-- Verifiable Milestones Strip -->
+      <div class="container">
+        <div class="metrics-strip">
+          <div class="metric-item">
+            <span class="metric-value">02+</span>
+            <span class="metric-label">Deployed Web Builds</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value">100%</span>
+            <span class="metric-label">Hand-Crafted HTML/CSS</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value">Mobile</span>
+            <span class="metric-label">First Responsive UI</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills & Capabilities Section -->
+    <section id="skills" class="section">
+      <div class="container">
+        <p class="section-eyebrow">TECHNICAL DISCIPLINES &amp; ARCHITECTURE</p>
+        <h2>Core Capabilities</h2>
+
+        <div class="skills-grid">
+          <div class="skill-card">
+            <span class="skill-tag">01 / STRUCTURE</span>
+            <h3>Semantic HTML5</h3>
+            <p>Structured, standards-compliant markup engineered for accessibility, maintainability, and search engine clarity across multi-page and single-page applications.</p>
+          </div>
+
+          <div class="skill-card">
+            <span class="skill-tag">02 / DESIGN</span>
+            <h3>Responsive CSS3</h3>
+            <p>Precision-crafted dark-mode visual systems utilizing modern Flexbox and CSS Grid architectures to ensure seamless presentation across mobile, tablet, and desktop viewports.</p>
+          </div>
+
+          <div class="skill-card">
+            <span class="skill-tag">03 / DELIVERY</span>
+            <h3>Static Deployment &amp; Delivery</h3>
+            <p>Lean, performance-focused front-end deployments configured with clean routing, dependable asset delivery, and rapid load times.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Numbered 01 / 02 Projects Section -->
+    <section id="work" class="section">
+      <div class="container">
+        <p class="section-eyebrow">CURATED PORTFOLIO</p>
+        <h2>Selected Works</h2>
+
+        <div class="projects-list">
+          <a href="brightfix.html" class="project-row project-link">
+            <span class="project-num">01</span>
+            <div class="project-info">
+              <div class="project-header">
+                <div class="project-title-wrap">
+                  <h3>BrightFix Basic Tech</h3>
+                  <span class="project-badge">Multi-Page Site</span>
+                </div>
+                <span class="project-arrow">View Project →</span>
+              </div>
+              <p>A structured multi-page web platform designed to guide users through device configuration, data and contact migration, and foundational software workflows.</p>
+              <div class="project-tags">
+                <span class="tag">HTML5</span>
+                <span class="tag">Multi-Page</span>
+                <span class="tag">Tech Support UI</span>
+              </div>
+            </div>
+          </a>
+
+          <a href="#about" class="project-row project-link">
+            <span class="project-num">02</span>
+            <div class="project-info">
+              <div class="project-header">
+                <div class="project-title-wrap">
+                  <h3>Bright Space Studio</h3>
+                  <span class="project-badge">Live Portfolio</span>
+                </div>
+                <span class="project-arrow">Live Build ↑</span>
+              </div>
+              <p>A responsive dark-mode portfolio showcasing deliberate layout hierarchy, refined typographic rhythm, and direct client inquiry channels.</p>
+              <div class="project-tags">
+                <span class="tag">HTML5</span>
+                <span class="tag">CSS3</span>
+                <span class="tag">Dark UI</span>
+                <span class="tag">Responsive</span>
+              </div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <div class="container contact-box">
+        <p class="section-eyebrow">PROJECT INQUIRIES</p>
+        <h2>Initiate a conversation.</h2>
+        <p class="contact-sub">For project inquiries, technical collaborations, or front-end development engagements, submit the form below or reach out directly via email.</p>
+
+        <div class="contact-direct">
+          <a href="mailto:madubikebright@gmail.com" class="btn-primary">madubikebright@gmail.com</a>
+          <button type="button" id="copy-email-btn" class="btn-secondary">Copy Email</button>
+        </div>
+
+        <form action="https://formspree.io/f/moedbndz" method="POST" class="contact-form">
+          <div class="form-row">
+            <input type="text" name="name" placeholder="Your Full Name" required />
+            <input type="email" name="email" placeholder="Your Email Address" required />
+          </div>
+          <textarea name="message" rows="4" placeholder="Provide an overview of your project scope, timeline, or requirements..." required></textarea>
+          <button type="submit" class="btn-primary form-submit">Submit Inquiry →</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© 2026 Bright Space. Engineered from scratch.</p>
+      <div class="footer-links">
+        <a href="#about">Back to Top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+  const canvas = document.getElementById('bg-particles');
+  const ctx = canvas.getContext('2d');
+  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  let particles = [];
+  const particleCount = 38;
+
+  function resizeCanvas() {
+    canvas.width = window.innerWidth;
+    canvas.height = window.innerHeight;
+  }
+
+  function createParticles() {
+    particles = Array.from({ length: particleCount }, () => ({
+      x: Math.random() * canvas.width,
+      y: Math.random() * canvas.height,
+      radius: Math.random() * 1.8 + 0.8,
+      vx: (Math.random() - 0.5) * 0.35,
+      vy: (Math.random() - 0.5) * 0.35,
+      alpha: Math.random() * 0.45 + 0.15,
+      isBlue: Math.random() > 0.35
+    }));
+  }
+
+  function animateParticles() {
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+    for (const p of particles) {
+      p.x += p.vx;
+      p.y += p.vy;
+
+      if (p.x < 0) p.x = canvas.width;
+      if (p.x > canvas.width) p.x = 0;
+      if (p.y < 0) p.y = canvas.height;
+      if (p.y > canvas.height) p.y = 0;
+
+      ctx.beginPath();
+      ctx.arc(p.x, p.y, p.radius, 0, Math.PI * 2);
+      ctx.fillStyle = p.isBlue
+        ? `rgba(59, 130, 246, ${p.alpha})`
+        : `rgba(255, 255, 255, ${p.alpha * 0.7})`;
+      ctx.fill();
+    }
+
+    if (!prefersReducedMotion) {
+      requestAnimationFrame(animateParticles);
+    }
+  }
+
+  resizeCanvas();
+  createParticles();
+  animateParticles();
+
+  window.addEventListener('resize', () => {
+    resizeCanvas();
+    createParticles();
+  });
+    const copyBtn = document.getElementById('copy-email-btn');
+    if (copyBtn) {
+      copyBtn.addEventListener('click', () => {
+        navigator.clipboard.writeText('madubikebright@gmail.com');
+        copyBtn.textContent = 'Copied! ✓';
+        setTimeout(() => {
+          copyBtn.textContent = 'Copy Email';
+        }, 2000);
+      });
+    }
+  </script>
+</body>
+</html>
